@@ -13,6 +13,9 @@ This project is a test bed for developing a means for finding appropriate music 
 
 This development has been envisioned as a sequence of multiple incremental development cycles
 
+
+***
+
 ### Level 1: Building a multiuser test environment
 1. Develop a staple development environment using GITHUB and HEROKU
 1. Add Support for BootStrap 
@@ -32,6 +35,8 @@ This development has been envisioned as a sequence of multiple incremental devel
 
 ### Level Pie in the Sky: Use Eliza-like psychologist software gain insights into the mood
 
+***
+
 # Basic Operation of the System
 
 1. The user provides selection criteria for a music type (both mood and genre)
@@ -39,7 +44,7 @@ This development has been envisioned as a sequence of multiple incremental devel
 1. SoundCloud API responds with a playlist of proposed songs
 1. A JavaScript interface converts the response into HTML objects that can be clicked and heard.
 
-
+![System Diagram](https://github.com/rbatzing/musicfindercnx/doc/musicfinder.png)
 
 
 
