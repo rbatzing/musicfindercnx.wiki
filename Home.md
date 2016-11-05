@@ -13,18 +13,24 @@ This project is a test bed for developing a means for finding appropriate music 
 
 This development has been envisioned as a sequence of multiple development cycles
 
-1. Level 1: Building a multiuser test environment
- 1. Develop a staple development environment using GITHUB and HEROKU
- 1. Add Support for BootStrap 
- 1. Add a search request page
- 1. Add Support the SoundCloud API interface
- 1. Add JavaScript to parse the SoundCloud search results into 
-1. Level 2: Add functions to search by tags
-1. Level 3: Add functions to search by back links to music with similar tags
-1. Level 4: Add functions to search the lyrics of songs for similarity to required tags
-1. Level 5: Add functions to search by back links to music with similar sound texture
-1. Level 6: Add functions to find music of appropriate sound texture and meaning to the mood tags selected
-1. Level Pie in the Sky: Add a interface to Eliza psychologist software to suggest appropriate mood tags to search 
+### Level 1: Building a multiuser test environment
+1. Develop a staple development environment using GITHUB and HEROKU
+1. Add Support for BootStrap 
+1. Add a search request page
+1. Add Support the SoundCloud API interface
+1. Add JavaScript to parse the SoundCloud search results into 
+
+### Level 2: Search by text tags
+
+### Level 3: Search by back links to music with similar tags
+
+### Level 4: Search the lyrics of songs for similarity to required tags
+
+### Level 5: Search by back links to music with similar sound texture
+
+### Level 6: Search for both appropriate sound texture and mood tags selected
+
+### Level Pie in the Sky: Use Eliza-like psychologist software gain insights into the mood
 
 # Basic Theory of Work
 
