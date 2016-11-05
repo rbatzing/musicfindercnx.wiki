@@ -44,7 +44,7 @@ This development has been envisioned as a sequence of multiple incremental devel
 1. SoundCloud API responds with a playlist of proposed songs
 1. A JavaScript interface converts the response into HTML objects that can be clicked and heard.
 
-![System Diagram](https://github.com/rbatzing/musicfindercnx/doc/musicfinder.png)
+![System Diagram](https://github.com/rbatzing/musicfindercnx/blob/master/doc/musicfinder.png)
 
 
 
