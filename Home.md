@@ -46,6 +46,8 @@ This development has been envisioned as a sequence of multiple incremental devel
 
 ![System Diagram](https://github.com/rbatzing/musicfindercnx/blob/master/doc/musicfinder.png)
 
+## ERD
 
+![System Diagram](https://github.com/rbatzing/musicfindercnx/blob/master/doc/class.png)
 
  
