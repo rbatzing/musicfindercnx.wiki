@@ -49,4 +49,21 @@ This development has been envisioned as a sequence of multiple incremental devel
 
 ![System Diagram](https://github.com/rbatzing/musicfindercnx/blob/master/doc/class.png)
 
+## Some unexplored ideas:
+
+* We feel that mapping between mood and genre may not be enough as it appears that hymns and Christian songs touch us on 4 different levels: 
  
+ 1. A nogut of truth about God: Good songs have a clear message to the heart: God is good, Jesus cares, He will never leave, etc
+
+ 1. The empathetic appeal to a human condition: Good song try to connect with their audience on some emotional level: fear of rejection, loss of loved ones, attacked by friends
+
+ 1. The musical texture/genre: Good music appeals to the personal taste in music and keeps us from being bored: foot stomping quick time, slow quiet but moving melody, jazz blues, kpop, etc.
+
+ 1. The emotional state that music induces: Good music help us transition into a new better state of mind: epic music driving us to be more courageous, sad melodies that highlight a loss that had great value, the overwhelming celebration that make us forget birth pains, etc.
+ 
+Any mapping system should look into these 4 dimensions.
+
+* If we launch this project in phases, it is possible to use the collective intelligence of our listeners as recorded by their selection preferences to determine which songs are most effective for which moods. When given a choice of several songs, note the songs that are selected first and listened to in their entirety.
+
+* Clicking on a chart of emoticons is a good way to let the listener provide a hint about their current mood.
+![Project icon](https://github.com/rbatzing/musicfindercnx/blob/master/theme_files/logo.png)
