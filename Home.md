@@ -1,5 +1,5 @@
-# Welcome to the #musicfindercnx wiki!
 ![Project icon](https://github.com/rbatzing/musicfindercnx/blob/master/theme_files/profile.png)
+# Welcome to the #musicfindercnx wiki!
 
 This project is a test bed for developing a means for finding appropriate music from a SoundCloud collection.
 
@@ -14,9 +14,7 @@ This project is a test bed for developing a means for finding appropriate music 
 
 This development has been envisioned as a sequence of multiple incremental development cycles
 
-
 ***
-
 ### Level 1: Building a multiuser test environment
 1. Develop a staple development environment using GITHUB and HEROKU
 1. Add Support for BootStrap 
