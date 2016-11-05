@@ -1,4 +1,5 @@
 # Welcome to the #musicfindercnx wiki!
+![Project icon](https://github.com/rbatzing/musicfindercnx/blob/master/theme_files/profile.png)
 
 This project is a test bed for developing a means for finding appropriate music from a SoundCloud collection.
 
