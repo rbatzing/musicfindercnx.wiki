@@ -11,7 +11,7 @@ This project is a test bed for developing a means for finding appropriate music 
 
 ## Development Goals
 
-This development has been envisioned as a sequence of multiple development cycles
+This development has been envisioned as a sequence of multiple incremental development cycles
 
 ### Level 1: Building a multiuser test environment
 1. Develop a staple development environment using GITHUB and HEROKU
@@ -32,7 +32,7 @@ This development has been envisioned as a sequence of multiple development cycle
 
 ### Level Pie in the Sky: Use Eliza-like psychologist software gain insights into the mood
 
-# Basic Theory of Work
+# Basic Operation of the System
 
 1. The user provides selection criteria for a music type (both mood and genre)
 1. An interface converts the search criteria to tags for music that is close to the selection criteria
