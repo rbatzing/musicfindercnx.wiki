@@ -1,7 +1,7 @@
 ![Project icon](https://github.com/rbatzing/musicfindercnx/blob/master/theme_files/profile.png)
 # Welcome to the #musicfindercnx wiki!
 
-This project is a test bed for developing a means for finding appropriate music from a SoundCloud collection.
+This project is a test bed for developing a means for finding appropriate music from a SoundCloud collection. A working site linked to the current code is located at https://musicfindercnx.herokuapp.com/
 
 ## Development Environment
 
