@@ -65,5 +65,6 @@ Any mapping system should look into these 4 dimensions.
 
 * If we launch this project in phases, it is possible to use the collective intelligence of our listeners as recorded by their selection preferences to determine which songs are most effective for which moods. When given a choice of several songs, note the songs that are selected first and listened to in their entirety.
 
-* Clicking on a chart of emoticons is a good way to let the listener provide a hint about their current mood.
+* Clicking on a chart of emoticons is a good way to let the listener provide a hint about their current mood. We have used images map to encode the regions and a javascript to handle the rescaling that occurs with a responsive interface.
+
 ![Project icon](https://github.com/rbatzing/musicfindercnx/blob/master/theme_files/logo.png)
